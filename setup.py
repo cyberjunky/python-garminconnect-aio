@@ -6,7 +6,7 @@ with open("README.md") as readme_file:
     readme = readme_file.read()
 
 setup(
-    author="Ron Klinkien",
+    author="cyberjunky",
     author_email="ron@cyberjunky.nl",
     classifiers=[
         "Programming Language :: Python :: 3",
